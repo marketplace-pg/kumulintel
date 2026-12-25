@@ -1,0 +1,96 @@
+
+.careers-hero{min-height:540px;padding:115px 0 100px}
+.careers-hero h1{font-size:clamp(44px,6.6vw,78px);max-width:850px}
+.careers-hero h1 em{font-style:normal;color:var(--gold)}
+.career-hero-note{margin-top:28px;color:#b6c2ce;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.career-dot{display:inline-block;width:7px;height:7px;background:var(--gold);border-radius:50%;margin-right:9px}
+.career-facts{background:#101f30;color:#fff;border-top:1px solid #ffffff15;border-bottom:1px solid #ffffff15}
+.career-facts-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.career-facts-grid>div{padding:25px 20px;border-right:1px solid #ffffff18;display:flex;flex-direction:column}
+.career-facts-grid>div:first-child{padding-left:0}
+.career-facts-grid>div:last-child{border:0}
+.career-facts-grid span{font:800 27px Manrope;color:var(--gold)}
+.career-facts-grid strong{font:700 13px Manrope;margin:4px 0}
+.career-facts-grid small{font-size:11px;color:#9eabb8}
+.career-intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:8%;align-items:start}
+.career-intro-grid h2,.application-copy h2{font:800 clamp(34px,4.6vw,54px)/1.12 Manrope;letter-spacing:-.045em;margin:0 0 20px}
+.career-intro-grid h2 em,.application-copy h2 em,.final-career-cta h2 em{font-style:normal;color:var(--gold)}
+.career-lead{font-size:18px;color:#526171;max-width:680px}
+.position-meta{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin-top:32px}
+.position-meta div{border-top:1px solid #dfe4e8;padding-top:12px}
+.position-meta small{display:block;color:#87919b;font-size:10px;text-transform:uppercase;letter-spacing:.1em}
+.position-meta strong{display:block;font:700 13px Manrope;margin-top:5px}
+.notice-panel{background:#f3f5f6;border-top:3px solid var(--gold);padding:28px}
+.notice-kicker{color:#9c7944;font-size:10px;font-weight:800;letter-spacing:.15em}
+.notice-panel h3{font:800 23px/1.2 Manrope;margin:17px 0 12px;color:#152436}
+.notice-panel p{font-size:13px;color:#5c6874}
+.notice-panel .notice-small{border-top:1px solid #dce2e6;padding-top:14px;font-size:11px}
+.career-duty-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.career-duty-grid article{padding:25px;background:#12243a;border:1px solid #ffffff16}
+.career-duty-grid article>span{color:var(--gold);font:800 12px Manrope}
+.career-duty-grid h3{font:700 17px Manrope;color:#fff;margin:20px 0 9px}
+.career-duty-grid p{font-size:12px;color:#b0bdc9;margin:0}
+.requirements-layout{display:grid;grid-template-columns:1.3fr .7fr;gap:35px;align-items:start}
+.requirements-list article{display:grid;grid-template-columns:42px 1fr;gap:15px;padding:20px 0;border-bottom:1px solid #dce2e7}
+.requirements-list article>b{font:800 16px Manrope;color:#b28f58}
+.requirements-list h3{font:700 16px Manrope;margin:0 0 6px}
+.requirements-list p{font-size:13px;color:#62707c;margin:0}
+.requirements-aside{background:#102137;color:#fff;padding:28px}
+.requirements-aside h3{font:700 19px Manrope;margin:0 0 16px}
+.requirements-aside ul{padding-left:18px;color:#d1d9e0;font-size:13px}
+.requirements-aside li{padding:5px 0}
+.requirements-aside p{font-size:11px;color:#aebbc7;border-top:1px solid #ffffff20;padding-top:15px}
+.career-two-col{display:grid;grid-template-columns:1fr 1fr;gap:7%}
+.career-two-col h3{font:700 20px Manrope;margin:0 0 12px}
+.career-two-col p{font-size:14px;color:#5b6875}
+.document-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.document-grid article{background:#12243a;border:1px solid #ffffff1c;padding:24px;min-height:240px}
+.document-grid article.priority-doc{border-color:#b9965f}
+.doc-tag{font-size:9px;font-weight:800;letter-spacing:.13em;color:var(--gold)}
+.doc-icon{width:43px;height:43px;border:1px solid #c7a66a66;color:var(--gold);display:grid;place-items:center;font:800 13px Manrope;margin:20px 0 15px}
+.document-grid h3{font:700 16px Manrope;color:#fff;margin:0 0 8px}
+.document-grid p{font-size:12px;color:#afbbc7;margin:0}
+.referee-note{margin-top:18px;padding:17px 20px;border-left:3px solid var(--gold);background:#12243a;color:#c4ced7;font-size:12px}
+.referee-note strong{color:#fff}
+.process-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.process-grid article{border-top:2px solid var(--gold);padding:20px 15px;background:#f4f6f8}
+.process-grid article>span{font:800 21px Manrope;color:#b38e56}
+.process-grid h3{font:700 16px Manrope;margin:15px 0 8px}
+.process-grid p{font-size:12px;color:#65717d;margin:0}
+.application-section{background:#0a1522;color:#fff}
+.application-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:6%;align-items:start}
+.application-copy{position:sticky;top:115px}
+.application-copy>p:not(.eyebrow){font-size:14px;color:#bdc8d2}
+.email-direct-card{padding:22px;margin-top:28px;background:#12243a;border:1px solid #ffffff1c;border-left:3px solid var(--gold)}
+.email-label{font-size:9px;letter-spacing:.15em;color:var(--gold);font-weight:800}
+.email-direct-card h3{font:700 18px Manrope;margin:13px 0 7px}
+.email-direct-card p{font-size:12px;color:#b4c0ca}
+.email-direct-card>a{color:var(--gold);font:700 16px Manrope;overflow-wrap:anywhere}
+.email-direct-card .email-hint{font-size:11px;margin-bottom:0}
+.privacy-warning{font-size:11px!important;color:#aebbc7!important;border-top:1px solid #ffffff1b;padding-top:18px;margin-top:22px}
+.application-form{background:#fff;color:#172637;padding:30px;border-top:4px solid var(--gold);box-shadow:0 20px 60px #0003}
+.form-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid #e1e6ea;padding-bottom:16px;margin-bottom:20px}
+.form-heading span{font:800 15px Manrope;letter-spacing:.08em}
+.form-heading small{font-size:10px;color:#7c8791}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.form-grid>label{display:block;font-size:11px;font-weight:700;color:#354353}
+.form-grid input:not([type=checkbox]),.form-grid select,.form-grid textarea{display:block;width:100%;margin-top:7px;border:1px solid #cbd4dc;background:#fbfcfd;padding:12px;color:#172637;font-size:12px;outline:none;border-radius:0}
+.form-grid input:focus,.form-grid select:focus,.form-grid textarea:focus{border-color:#ae8b55;box-shadow:0 0 0 3px #c7a66a20}
+.form-grid .full{grid-column:1/-1}
+.upload-block{padding:20px;background:#f3f5f6;border:1px solid #e0e5e9}
+.upload-block h3{font:700 16px Manrope;margin:0 0 5px}
+.upload-block>p{font-size:11px;color:#697582;margin:0 0 15px}
+.upload-block label{display:block;margin-top:13px}
+.upload-block input[type=file]{padding:9px;background:#fff;font-size:11px}
+.upload-note{border-top:1px solid #d9e0e5;padding-top:12px!important;margin:15px 0 0!important}
+.consent-check{display:flex!important;align-items:flex-start;gap:10px;font-weight:500!important;line-height:1.5}
+.consent-check input{margin:2px 0 0;flex:0 0 auto}
+.submit-area{padding-top:5px}
+.submit-button{width:100%;border:0}
+.form-disclaimer,.form-error{font-size:10px;color:#6e7a85;line-height:1.6}
+.form-error{color:#a33}
+.honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;opacity:0!important}
+.final-career-cta{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:15px 0}
+.final-career-cta h2{font:800 clamp(28px,4vw,43px)/1.15 Manrope;letter-spacing:-.04em;margin:0}
+@media(max-width:900px){.career-intro-grid,.requirements-layout,.application-layout{grid-template-columns:1fr}.application-copy{position:static}.career-duty-grid{grid-template-columns:repeat(2,1fr)}.process-grid{grid-template-columns:repeat(3,1fr)}.career-facts-grid{grid-template-columns:repeat(2,1fr)}.career-facts-grid>div:nth-child(2){border-right:0}.career-facts-grid>div:nth-child(3){padding-left:0}.document-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.careers-hero{padding:80px 0}.careers-hero h1{font-size:43px}.career-duty-grid,.document-grid,.career-two-col,.process-grid{grid-template-columns:1fr}.career-facts-grid span{font-size:23px}.career-facts-grid>div{padding:18px 12px}.position-meta{grid-template-columns:1fr}.application-form{padding:20px}.form-grid{grid-template-columns:1fr}.form-grid .full{grid-column:auto}.form-heading{align-items:flex-start;flex-direction:column}.final-career-cta{align-items:flex-start;flex-direction:column}.final-career-cta .button{width:100%}}
